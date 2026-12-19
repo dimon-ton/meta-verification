@@ -1,4 +1,5 @@
 .env
 reports/
+screenshots/
 __pycache__/
 *.pyc
